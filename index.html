@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Wesley Luan Menezes do Carmo Cardoso - Senior Software Engineer especializado em Python, IA Generativa, LLMs, FastAPI e Engenharia de Dados">
+  <meta name="theme-color" content="#0a0f1a">
+  <title>Wesley Luan Cardoso | Senior Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+</head>
+<body>
+  <a href="#main" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="#" class="nav__logo" aria-label="Início">WC</a>
+      <ul class="nav__list" role="list">
+        <li><a href="#about" class="nav__link">Sobre</a></li>
+        <li><a href="#timeline" class="nav__link">Trajetória</a></li>
+        <li><a href="#competencies" class="nav__link">Competências</a></li>
+        <li><a href="#projects" class="nav__link">Projetos</a></li>
+        <li><a href="#github" class="nav__link">GitHub</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contato</a></li>
+      </ul>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+        <span class="nav__hamburger"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__badge" aria-label="Status atual">Desenvolvedor Python Jr II na Revio</p>
+          <h1 id="hero-title" class="hero__title">
+            Wesley Luan Menezes<br><span class="hero__highlight">do Carmo Cardoso</span>
+          </h1>
+          <p class="hero__subtitle">Python • IA Generativa • LLMs • FastAPI • Engenharia de Dados • Automação</p>
+          <div class="hero__meta" role="list" aria-label="Informações de contato e localização">
+            <div class="hero__meta-item" role="listitem">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Santo André - SP</span>
+            </div>
+            <div class="hero__meta-item" role="listitem">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>(11) 9 6251-7989</span>
+            </div>
+            <div class="hero__meta-item" role="listitem">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <span>Wesleyluan0511@gmail.com</span>
+            </div>
+          </div>
+          <div class="hero__links" role="list" aria-label="Links profissionais">
+            <a href="https://linkedin.com/in/wesley-luan-03332b180" target="_blank" rel="noopener noreferrer" class="hero__link" aria-label="LinkedIn" role="listitem">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" class="hero__link" aria-label="GitHub" role="listitem">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+                      </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__orb"></div>
+          <div class="hero__code">
+            <pre><code><span class="kw">class</span> <span class="cls">SeniorEngineer</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="kw">self</span>):
+        <span class="kw">self</span>.stack = [
+            <span class="str">"Python"</span>, <span class="str">"FastAPI"</span>, <span class="str">"LLMs"</span>,
+            <span class="str">"RAG"</span>, <span class="str">"Elasticsearch"</span>, <span class="str">"Docker"</span>,
+            <span class="str">"Kubernetes"</span>, <span class="str">"Azure DevOps"</span>, <span class="str">"CI/CD"</span>
+        ]
+        <span class="kw">self</span>.focus = <span class="str">"IA Generativa & Automação"</span>
+
+    <span class="kw">def</span> <span class="fn">build</span>(<span class="kw">self</span>):
+        <span class="kw">return</span> <span class="str">"Soluções escaláveis"</span></code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="about-title" class="section__title">Sobre Mim</h2>
+          <p class="section__subtitle">Minha jornada, propósito e o que me move</p>
+        </header>
+        <div class="about__grid">
+          <article class="about__story">
+            <h3 class="about__story-title">Minha História</h3>
+            <div class="about__story-content">
+              <p>Comecei como Jovem Aprendiz na Expedição e estagiário na Renner, desenvolvendo automações com BluePrism por 1 ano e 9 meses. Essa base em automação de processos me levou à Dirwa como Analista Jr RPA (1 ano e 2 meses), onde atuei em melhorias contínuas, monitoramento e sustentação de automações críticas com ServiceNow e Automation HUB.</p>
+              <p>Em 2024, ingressei na Revio como Desenvolvedor Python Jr, onde me especializei na integração de LLMs a processos corporativos reais: APIs de IA Generativa, agentes inteligentes de classificação e atendimento, e arquiteturas RAG com Elasticsearch. Fui promovido a Desenvolvedor Python Jr II, desenvolvendo APIs assíncronas com FastAPI, scrapings avançados e aplicando metodologias ágeis.</p>
+              <p>Hoje, atuo como Desenvolvedor Python Jr II na Revio, focado em integração de LLMs, arquiteturas RAG com Elasticsearch, framework unificado de scraping e pipelines de CI/CD no Azure DevOps. Minha formação em Tecnologia em Análise e Desenvolvimento de Sistemas pela FATEC São Caetano do Sul (concluída em Dez/2025) complementa minha base prática.</p>
+            </div>
+          </article>
+          <article class="about__golden">
+            <h3 class="about__golden-title">Golden Circle</h3>
+            <div class="golden-circle" role="img" aria-label="Golden Circle: Why, How, What">
+              <div class="golden-circle__ring golden-circle__why">
+                <div class="golden-circle__icon" aria-hidden="true">?</div>
+                <span class="golden-circle__label">POR QUÊ</span>
+                <p class="golden-circle__text">Transformar problemas complexos de dados e sistemas em arquiteturas eficientes, automatizadas e escaláveis, simplificando processos e gerando impacto real no negócio.</p>
+              </div>
+              <div class="golden-circle__ring golden-circle__how">
+                <div class="golden-circle__icon" aria-hidden="true">⚙</div>
+                <span class="golden-circle__label">COMO</span>
+                <p class="golden-circle__text">Através da autonomia técnica, busca contínua por boas práticas (Arquitetura e DevOps) e colaboração ativa com o time — compartilhando conhecimento, otimizando códigos e apoiando a evolução de todos.</p>
+              </div>
+              <div class="golden-circle__ring golden-circle__what">
+                <div class="golden-circle__icon" aria-hidden="true">📦</div>
+                <span class="golden-circle__label">O QUÊ</span>
+                <p class="golden-circle__text">Projetos de engenharia de dados e extrações (scraping), arquiteturas de banco de dados resilientes e fluxos automatizados de CI/CD que garantem entregas rápidas, escaláveis e sem gargalos.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section timeline" aria-labelledby="timeline-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="timeline-title" class="section__title">Trajetória Profissional</h2>
+          <p class="section__subtitle">Evolução de Aprendiz a Desenvolvedor Python</p>
+        </header>
+        <ol class="timeline__list" role="list">
+          <li class="timeline__item" aria-label="2020-2022: Jovem Aprendiz e Estagiário na Renner">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2020-2022">2020 — 2022</time>
+              <h3 class="timeline__role">Jovem Aprendiz / Estagiário RPA</h3>
+              <p class="timeline__company">Renner</p>
+              <p class="timeline__desc">Automações com BluePrism (1 ano e 9 meses). Base sólida em automação de processos e RPA.</p>
+              <div class="timeline__tags">
+                <span class="tag">BluePrism</span>
+                <span class="tag">RPA</span>
+                <span class="tag">Automação</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item" aria-label="2022-2023: Desenvolvedor RPA na Renner">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2022-2023">Jan 2022 — Set 2023</time>
+              <h3 class="timeline__role">Desenvolvedor RPA</h3>
+              <p class="timeline__company">Renner</p>
+              <p class="timeline__desc">Automação de cadastro de ordens, solução para filas no Qualitor, SDDs, walkthroughs técnicos, ServiceNow, Automation HUB, Kanbanize.</p>
+              <div class="timeline__tags">
+                <span class="tag">BluePrism</span>
+                <span class="tag">Qualitor</span>
+                <span class="tag">SDD</span>
+                <span class="tag">ServiceNow</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item" aria-label="2023-2024: Analista Jr RPA na Dirwa">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2023-2024">Set 2023 — Out 2024</time>
+              <h3 class="timeline__role">Analista Jr RPA</h3>
+              <p class="timeline__company">Dirwa</p>
+              <p class="timeline__desc">Melhorias contínuas em automações críticas, monitoramento, sustentação, gestão de chamados via ServiceNow e Automation HUB, comunicação com clientes estratégicos.</p>
+              <div class="timeline__tags">
+                <span class="tag">ServiceNow</span>
+                <span class="tag">Automation HUB</span>
+                <span class="tag">RPA</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item" aria-label="2024-2025: Desenvolvedor Python Jr na Revio">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2024-2025">Out 2024 — 2025</time>
+              <h3 class="timeline__role">Desenvolvedor Python Jr</h3>
+              <p class="timeline__company">Revio</p>
+              <p class="timeline__desc">Integração de LLMs, agentes inteligentes, RAG com Elasticsearch, web scraping (BeautifulSoup), parsers PDF/XML, APIs assíncronas FastAPI, CI/CD Azure DevOps, Docker, Kubernetes.</p>
+              <div class="timeline__tags">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">LLMs</span>
+                <span class="tag">RAG</span>
+                <span class="tag">Elasticsearch</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Azure DevOps</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item" aria-label="2025-2026: Desenvolvedor Python Jr II na Revio">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2025-2026">2025 — 2026</time>
+              <h3 class="timeline__role">Desenvolvedor Python Jr II</h3>
+              <p class="timeline__company">Revio</p>
+              <p class="timeline__desc">Promoção. Desenvolvimento de APIs utilizadas pelo time, scrapings avançados, metodologias ágeis em extrações processuais, aprofundamento em bancos de dados relacionais e não-relacionais, FastAPI, mineração de dados.</p>
+              <div class="timeline__tags">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Scraping</span>
+                <span class="tag">Banco de Dados</span>
+                <span class="tag">Metodologias Ágeis</span>
+              </div>
+            </div>
+          </li>
+                    <li class="timeline__item timeline__item--education" aria-label="2025: Formação em ADS na FATEC">
+            <div class="timeline__marker timeline__marker--education"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2025">Dez 2025</time>
+              <h3 class="timeline__role">Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+              <p class="timeline__company">FATEC São Caetano do Sul</p>
+              <p class="timeline__desc">Concluído. Foco em Bancos de Dados, FastAPI, Mineração de Dados, TCC: Rede Social para Gamers.</p>
+              <div class="timeline__tags">
+                <span class="tag">ADS</span>
+                <span class="tag">FATEC</span>
+                <span class="tag">TCC</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="competencies" class="section competencies" aria-labelledby="competencies-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="competencies-title" class="section__title">Competências</h2>
+          <p class="section__subtitle">CliftonStrengths + Stack Técnica</p>
+        </header>
+        <div class="competencies__grid">
+          <article class="competencies__strengths">
+            <h3 class="competencies__subtitle">CliftonStrengths (Top 5)</h3>
+            <ul class="strengths__list" role="list">
+              <li class="strengths__item">
+                <span class="strengths__rank">01</span>
+                <div class="strengths__info">
+                  <h4 class="strengths__name">Analítico</h4>
+                  <p class="strengths__desc">Busca causas e razões. Pensamento crítico para resolver problemas complexos.</p>
+                </div>
+              </li>
+              <li class="strengths__item">
+                <span class="strengths__rank">02</span>
+                <div class="strengths__info">
+                  <h4 class="strengths__name">Foco</h4>
+                  <p class="strengths__desc">Define prioridades claras. Executa com disciplina e direcionamento.</p>
+                </div>
+              </li>
+              <li class="strengths__item">
+                <span class="strengths__rank">03</span>
+                <div class="strengths__info">
+                  <h4 class="strengths__name">Responsabilidade</h4>
+                  <p class="strengths__desc">Assume ownership total. Entrega com qualidade e integridade.</p>
+                </div>
+              </li>
+              <li class="strengths__item">
+                <span class="strengths__rank">04</span>
+                <div class="strengths__info">
+                  <h4 class="strengths__name">Aprendizado Contínuo</h4>
+                  <p class="strengths__desc">Sede por novos conhecimentos. Adapta-se rápido a novas tecnologias.</p>
+                </div>
+              </li>
+              <li class="strengths__item">
+                <span class="strengths__rank">05</span>
+                <div class="strengths__info">
+                  <h4 class="strengths__name">Realizador</h4>
+                  <p class="strengths__desc">Transforma ideias em resultados tangíveis. Produtividade consistente.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+          <article class="competencies__stack">
+            <h3 class="competencies__subtitle">Stack Técnica</h3>
+            <div class="stack__categories">
+              <div class="stack__category">
+                <h4 class="stack__category-title">IA & Agentes</h4>
+                <div class="stack__chips" role="list" aria-label="Tecnologias de IA e Agentes">
+                  <span class="chip" role="listitem">LLMs</span>
+                  <span class="chip" role="listitem">IA Generativa</span>
+                  <span class="chip" role="listitem">Agentes Inteligentes</span>
+                  <span class="chip" role="listitem">RAG</span>
+                  <span class="chip" role="listitem">Elasticsearch</span>
+                  <span class="chip" role="listitem">Vector Search</span>
+                </div>
+              </div>
+              <div class="stack__category">
+                <h4 class="stack__category-title">Backend & APIs</h4>
+                <div class="stack__chips" role="list" aria-label="Tecnologias de Backend e APIs">
+                  <span class="chip" role="listitem">Python</span>
+                  <span class="chip" role="listitem">FastAPI</span>
+                  <span class="chip" role="listitem">asyncio</span>
+                  <span class="chip" role="listitem">REST APIs</span>
+                  <span class="chip" role="listitem">POO</span>
+                  <span class="chip" role="listitem">Pydantic</span>
+                </div>
+              </div>
+              <div class="stack__category">
+                <h4 class="stack__category-title">Dados & Extração</h4>
+                <div class="stack__chips" role="list" aria-label="Tecnologias de Dados e Extração">
+                  <span class="chip" role="listitem">Web Scraping</span>
+                  <span class="chip" role="listitem">BeautifulSoup</span>
+                  <span class="chip" role="listitem">PDF Parsing</span>
+                  <span class="chip" role="listitem">XML Parsing</span>
+                  <span class="chip" role="listitem">Data Mining</span>
+                  <span class="chip" role="listitem">ETL</span>
+                </div>
+              </div>
+              <div class="stack__category">
+                <h4 class="stack__category-title">DevOps & Infra</h4>
+                <div class="stack__chips" role="list" aria-label="Tecnologias de DevOps e Infraestrutura">
+                  <span class="chip" role="listitem">Azure DevOps</span>
+                  <span class="chip" role="listitem">Azure Pipelines</span>
+                  <span class="chip" role="listitem">CI/CD</span>
+                  <span class="chip" role="listitem">Docker</span>
+                  <span class="chip" role="listitem">Docker Compose</span>
+                  <span class="chip" role="listitem">Kubernetes</span>
+                  <span class="chip" role="listitem">Linux</span>
+                  <span class="chip" role="listitem">AWS</span>
+                  <span class="chip" role="listitem">Git</span>
+                </div>
+              </div>
+              <div class="stack__category">
+                <h4 class="stack__category-title">Bancos de Dados</h4>
+                <div class="stack__chips" role="list" aria-label="Bancos de Dados">
+                  <span class="chip" role="listitem">PostgreSQL</span>
+                  <span class="chip" role="listitem">MongoDB</span>
+                  <span class="chip" role="listitem">Elasticsearch</span>
+                  <span class="chip" role="listitem">Redis</span>
+                  <span class="chip" role="listitem">SQL</span>
+                  <span class="chip" role="listitem">NoSQL</span>
+                </div>
+              </div>
+              <div class="stack__category">
+                <h4 class="stack__category-title">Idiomas</h4>
+                <div class="stack__chips" role="list" aria-label="Idiomas">
+                  <span class="chip" role="listitem">Inglês Intermediário</span>
+                  <span class="chip" role="listitem">Espanhol Básico</span>
+                  <span class="chip" role="listitem">Português Nativo</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="projects-title" class="section__title">Projetos em Destaque</h2>
+          <p class="section__subtitle">2025 — Entregas com métricas reais</p>
+        </header>
+        <div class="projects__grid">
+          <article class="project" aria-labelledby="project-1-title">
+            <div class="project__header">
+              <h3 id="project-1-title" class="project__title">Agente Inteligente & RAG</h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc">Solução para automação e consultas inteligentes de documentos em larga escala. Arquitetura combina APIs assíncronas FastAPI, integração com LLMs via API, busca vetorial/híbrida no Elasticsearch para recuperação contextualizada (RAG) e esteiras de CI/CD automatizadas no Azure DevOps.</p>
+            <div class="project__metrics" role="list" aria-label="Métricas do projeto">
+              <div class="metric" role="listitem">
+                <span class="metric__value">90%+</span>
+                <span class="metric__label">Precisão RAG</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value"><500ms</span>
+                <span class="metric__label">Latência P95</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value">10x</span>
+                <span class="metric__label">Throughput</span>
+              </div>
+            </div>
+            <div class="project__tech" role="list" aria-label="Tecnologias utilizadas">
+              <span class="chip" role="listitem">FastAPI</span>
+              <span class="chip" role="listitem">LLMs</span>
+              <span class="chip" role="listitem">Elasticsearch</span>
+              <span class="chip" role="listitem">RAG</span>
+              <span class="chip" role="listitem">Azure DevOps</span>
+              <span class="chip" role="listitem">Docker</span>
+            </div>
+            <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" class="project__link" aria-label="Ver repositório no GitHub">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>Repositório</span>
+            </a>
+          </article>
+          <article class="project" aria-labelledby="project-2-title">
+            <div class="project__header">
+              <h3 id="project-2-title" class="project__title">Framework Unificado de Scraping</h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc">Arquitetura e padronização de motor de extração para múltiplos tribunais/alvos. Eliminação de código redundante via Design Patterns (Factory/Strategy), modularização por tribunal, otimização de concorrência/paralelismo, tratamento resiliente de exceções/bloqueios e integração DevOps com testes de regressão automatizados.</p>
+            <div class="project__metrics" role="list" aria-label="Métricas do projeto">
+              <div class="metric" role="listitem">
+                <span class="metric__value">70%</span>
+                <span class="metric__label">Redução tempo dev</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value">95%+</span>
+                <span class="metric__label">Taxa sucesso</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value">30</span>
+                <span class="metric__label">Tribunais suportados</span>
+              </div>
+            </div>
+            <div class="project__tech" role="list" aria-label="Tecnologias utilizadas">
+              <span class="chip" role="listitem">Python</span>
+              <span class="chip" role="listitem">Factory Pattern</span>
+              <span class="chip" role="listitem">Strategy Pattern</span>
+              <span class="chip" role="listitem">AsyncIO</span>
+              <span class="chip" role="listitem">CI/CD</span>
+              <span class="chip" role="listitem">Docker</span>
+            </div>
+            <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" class="project__link" aria-label="Ver repositório no GitHub">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>Repositório</span>
+            </a>
+          </article>
+          <article class="project" aria-labelledby="project-3-title">
+            <div class="project__header">
+              <h3 id="project-3-title" class="project__title">Arquitetura DB Gerenciamento Clientes</h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc">Modelagem de banco de dados para gerenciamento de clientes. Modelagem resiliente, otimização de queries, índices estratégicos, particionamento e governança de dados.</p>
+            <div class="project__metrics" role="list" aria-label="Métricas do projeto">
+              <div class="metric" role="listitem">
+                <span class="metric__value">40%</span>
+                <span class="metric__label">Redução latência</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value">99.9%</span>
+                <span class="metric__label">Disponibilidade</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value">1M+</span>
+                <span class="metric__label">Registros/dia</span>
+              </div>
+            </div>
+            <div class="project__tech" role="list" aria-label="Tecnologias utilizadas">
+              <span class="chip" role="listitem">PostgreSQL</span>
+              <span class="chip" role="listitem">Modelagem</span>
+              <span class="chip" role="listitem">Particionamento</span>
+              <span class="chip" role="listitem">Governança</span>
+            </div>
+            <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" class="project__link" aria-label="Ver repositório no GitHub">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>Privado</span>
+            </a>
+          </article>
+          <article class="project" aria-labelledby="project-4-title">
+            <div class="project__header">
+              <h3 id="project-4-title" class="project__title">Extrações Tributárias em Escala</h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc">Desenvolvimento contínuo de extrações de dados tributários. Parsers automatizados para PDF/XML, validação de dados, idempotência, monitoramento de execuções e alertas via Azure DevOps.</p>
+            <div class="project__metrics" role="list" aria-label="Métricas do projeto">
+              <div class="metric" role="listitem">
+                <span class="metric__value">500+</span>
+                <span class="metric__label">Fontes/dia</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value"><2%</span>
+                <span class="metric__label">Taxa erro</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric__value">100%</span>
+                <span class="metric__label">Automatizado</span>
+              </div>
+            </div>
+            <div class="project__tech" role="list" aria-label="Tecnologias utilizadas">
+              <span class="chip" role="listitem">Python</span>
+              <span class="chip" role="listitem">PDF Parsing</span>
+              <span class="chip" role="listitem">XML</span>
+              <span class="chip" role="listitem">Azure DevOps</span>
+              <span class="chip" role="listitem">Monitoramento</span>
+            </div>
+            <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" class="project__link" aria-label="Ver repositório no GitHub">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              <span>Privado</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="github" class="section github" aria-labelledby="github-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="github-title" class="section__title">Repositórios no GitHub</h2>
+          <p class="section__subtitle">Projetos open source e estudos públicos</p>
+        </header>
+        <div class="github__grid" id="github-repos" role="list" aria-label="Repositórios do GitHub">
+          <div class="github__loading" role="status" aria-live="polite">
+            <svg class="github__spinner" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="31.4 31.4"/></svg>
+            <span>Carregando repositórios...</span>
+          </div>
+        </div>
+        <div class="github__cta" style="text-align: center; margin-top: var(--space-10);">
+          <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            <span>Ver Perfil Completo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="contact-title" class="section__title">Vamos Conversar?</h2>
+          <p class="section__subtitle">Aberto a oportunidades, colaborações e trocas técnicas</p>
+        </header>
+        <div class="contact__grid">
+          <article class="contact__card">
+            <div class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <h3 class="contact__title">LinkedIn</h3>
+            <p class="contact__desc">Conexões profissionais, networking e oportunidades</p>
+            <a href="https://linkedin.com/in/wesley-luan-03332b180" target="_blank" rel="noopener noreferrer" class="btn btn--outline contact__btn">
+              Conectar
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
+            </a>
+          </article>
+                    <article class="contact__card">
+            <div class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <h3 class="contact__title">E-mail</h3>
+            <p class="contact__desc">Para propostas diretas e conversas mais longas</p>
+            <a href="mailto:Wesleyluan0511@gmail.com" class="btn btn--outline contact__btn">
+              Enviar E-mail
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="footer__copyright">&copy; 2026 Wesley Luan Menezes do Carmo Cardoso. Licença MIT.</p>
+      <p class="footer__built">Construído com HTML, CSS e JavaScript puros — Deploy no GitHub Pages</p>
+      <div class="footer__links">
+        <a href="https://github.com/Wesley-luan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/wesley-luan-03332b180" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
